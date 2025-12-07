@@ -1,6 +1,4 @@
 # AMS-595-Project-7
-
-# AMS 595 Project 7  
 ### C++ Basic Syntax
 
 This repository contains all code and explanations for **AMS 595 Project 7**, which focuses on core C++ concepts including conditionals, loops, vector operations, prime testing/factorization, and algorithmic problem solving.
