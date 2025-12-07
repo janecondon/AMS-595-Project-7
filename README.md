@@ -250,5 +250,4 @@ This project reinforces key C++ programming techniques, including:
 - Performing numerical factorization  
 - Constructing Pascal’s Triangle iteratively  
 
-These exercises provided hands-on experience with core syntax and algorithmic thinking in C++.
 
